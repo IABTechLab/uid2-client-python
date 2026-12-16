@@ -30,14 +30,15 @@ dependencies = [
     "typing-extensions>=4.5.0"
 ]
 
-[project.optional-dependencies]
-dev = [
-    "pytest",
-    "pytest-cov",
-    "unittest-xml-reporting"
-]
 [project.license]
 file="LICENSE"
 [project.urls]
 "Homepage" = "https://github.com/IABTechLab/uid2-client-python"
 "Bug Tracker" = "https://github.com/IABTechLab/uid2-client-python/issues"
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "pytest-cov",
+    "unittest-xml-reporting"
+]
