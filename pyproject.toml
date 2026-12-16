@@ -22,6 +22,7 @@ classifiers = [
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
 ]
+keywords = ["uid2","euid"]
 requires-python = ">=3.8"
 dependencies = [
     "pycryptodome",
@@ -35,7 +36,6 @@ dev = [
     "pytest-cov",
     "unittest-xml-reporting"
 ]
-keywords = ["uid2","euid"]
 [project.license]
 file="LICENSE"
 [project.urls]
